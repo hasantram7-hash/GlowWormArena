@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GlowWormArena</string>
+    <string name="title_activity_main">GlowWormArena</string>
+    <string name="package_name">com.glowworm.arena</string>
+    <string name="custom_url_scheme">com.glowworm.arena</string>
+</resources>
